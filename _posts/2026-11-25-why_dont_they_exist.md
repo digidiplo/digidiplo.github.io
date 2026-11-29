@@ -1,6 +1,6 @@
 ---
 title: "Why doesn't this exist already?"
-image: /assets/img/Tactile 1990s Zine Gadget Collage.png
+image: /assets/img/Screenshot 2026-11-29 at 11.36.17.png
 published: true
 ---
 
@@ -12,8 +12,6 @@ Fascinating [study from the BMJ on fall reports](https://www.bmj.com/content/337
 A key quote is that "Lying on the floor for a long time is thus one of the most serios conditions of a fall..." and as the population ages this problem is going to get worse and worse. 
 
 Almost 20 years ago, this research found that despite call alarm systems being increasingly available and effective, "uptake and adherence is low". 
-
-![
 
 As I mentioned earlier, over half of the study's fall reports were found on the floor, with 88% along when this happened, and the inability to get up off the floor is common. 
 
