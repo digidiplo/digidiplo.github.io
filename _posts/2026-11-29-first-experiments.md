@@ -12,8 +12,8 @@ Spent a few hours this weekend building the idea a bit further.
 - **The sensor expects 2.4 m of height** - mine only go to 2.3 m so this is going to be tricky for smaller homes like mine. Interestingly, the average height of a ceiling in the UK is 2.4 m, though the standard is 2.3 m like mine. This might make tools like the MR60FDA2 less effective in many homes around the UK. 
 - **It reports falls about 20 to 30 seconds late,** I think it's waiting to see any further movements. I need to look into this a bit further to establish why it does this. I think the idea is, it double-checks to see if someone is still there before sending an alert, so it's not as though someone just left the room.
 
-!45 degree, 2.1 m height](assets/img/IMG_2830.jpg)
-![ceiling, 2.3 m height](assets/img/IMG_2832.jpg)
+![45 degree, 2.1 m height](/assets/img/IMG_2830.jpg)
+![ceiling, 2.3 m height](/assets/img/IMG_2832.jpg)
 
 **What I did today**
 1. Connected the Seeed MR60FDA2 60 GHz radar kit to my Wi-Fi and had Claude write a Python logger that records what it sees (presence and falls) to a spreadsheet.
