@@ -1,6 +1,6 @@
 ---
 title: "Why doesn't this exist already?"
-image: /assets/img/Screenshot 2026-11-29 at 11.36.17.png
+image: /assets/img/BMJ research.png
 published: true
 ---
 
