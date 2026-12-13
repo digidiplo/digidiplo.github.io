@@ -31,6 +31,8 @@ When they built their experiment, there wasn't much additional hardware and for 
 - **segmentated** and establishing unusual events, then
 - **classification** to establish what had happened, passing it into a machine learning model. They extracted 8 features from the sensor data, then fed it into a Support Vector Machine (SVM) to distinguish between categories. Thought: given this is almost 10 years ago, I wonder how this has developed since then?
 
+![Fig. 9. Spectrogram for a series of different activities](assets/img/spectogram.png)
+
 While their system RT-Fall was better than WiFall, it had some pretty major limitations:
 
 - **Moving furniture.** Moving a single piece of furniture caused reduction in sensitivity from 89% to 57% - that's massive! Once the model was re-trained, it was fine again. So this is telling me that you'd need a system that recognises when there's been a movement of furniture in a room and then automatically recalibrate. I'm not sure how long that would take, but there would be time where the system is out of commission, but it would at least be aware that something had changed. But surely it could recognise this quite simply - so I think this could be overcome.
