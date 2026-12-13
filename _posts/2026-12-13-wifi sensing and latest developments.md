@@ -4,7 +4,7 @@ image: assets/img/Vintage Torn-Paper Spiral Collage.png
 published: true
 ---
 
-I've been a rough two weeks - taken down by the flu that spreading everywhere and had a gremlin weekend. Was tempted to do it again this weekend, but concerned I'll go a little mad. So on with the research. Note: while I'm doing my own research, in the background I'm reaching out to potential customers to get their personal experience - the best there is!
+I've had a rough two weeks - taken down by the flu that spreading everywhere and had a gremlin weekend. Was tempted to do it again this weekend, but concerned I'll go a little mad. So on with the research. Note: while I'm doing my own research, in the background I'm reaching out to potential customers to get their personal experience - the best there is!
 
 Had a great evening in London this week where I tested the idea, including with some CTOs. Lots of good feedback and new avenues to explore. Most importantly, why do you even need a physical device? Couldn't you harness sensors that already exist to make a start?
 
