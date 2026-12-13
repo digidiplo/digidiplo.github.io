@@ -1,6 +1,6 @@
 ---
 title: "Wifi Sensing, and latest developments"
-image: assets/img/Vintage Torn-Paper Spiral Collage.png
+image: assets/img/abstract_collage.webp
 published: true
 ---
 
