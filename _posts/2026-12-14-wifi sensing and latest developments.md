@@ -31,18 +31,18 @@ When they built their experiment, there wasn't much additional hardware and for 
 - **segmentated** and establishing unusual events, then
 - **classification** to establish what had happened, passing it into a machine learning model. They extracted 8 features from the sensor data, then fed it into a Support Vector Machine (SVM) to distinguish between categories. Thought: given this is almost 10 years ago, I wonder how this has developed since then?
 
-While their system RT-Fall was better than WiFall, it had some pretty major limitations.
+While their system RT-Fall was better than WiFall, it had some pretty major limitations:
 
-## Moving furniture
-Moving a single piece of furniture caused reduction in sensitivity from 89% to 57% - that's massive! Once the model was re-trained, it was fine again. So this is telling me that you'd need a system that recognises when there's been a movement of furniture in a room and then automatically recalibrate. I'm not sure how long that would take, but there would be time where the system is out of commission, but it would at least be aware that something had changed. But surely it could recognise this quite simply - so I think this could be overcome. 
-
-## Moving into another house (generalisation across homes)
-We'd need a system that would be able to calibrate itself in a new room without the person having to simulate falls. Perhaps this is something new software is capable of achieving. Generalisation across homes is going to be difficult. I think the way we can get over this is to see how AI has developed over the passed decade and see if there are some solutions we could identify.
-
-## Multiple people and generalisation across people
-The system can't reliably understand the signals when there are two people moving about the room. I think we could solve this since, if there's another person there, the system could recognise this and pause - because the system is meant to work when someone is alone! So if someone else is in the room, they'd be able to help the person if they fall. So I don't think this is a major problem.
-
-## False alarms (the base rate problem)
-Ye old faithful! It seems no matter how good a system is, there will always be false positives. Falls will be rare compared to regular activities, so we're going to need a system that is well acquanted with regular activities.
+- **Moving furniture.** Moving a single piece of furniture caused reduction in sensitivity from 89% to 57% - that's massive! Once the model was re-trained, it was fine again. So this is telling me that you'd need a system that recognises when there's been a movement of furniture in a room and then automatically recalibrate. I'm not sure how long that would take, but there would be time where the system is out of commission, but it would at least be aware that something had changed. But surely it could recognise this quite simply - so I think this could be overcome.
+- **Moving into another house (generalisation across homes).** We'd need a system that would be able to calibrate itself in a new room without the person having to simulate falls. Perhaps this is something new software is capable of achieving. Generalisation across homes is going to be difficult. I think the way we can get over this is to see how AI has developed over the passed decade and see if there are some solutions we could identify.
+- **Multiple people and generalisation across people.** The system can't reliably understand the signals when there are two people moving about the room. I think we could solve this since, if there's another person there, the system could recognise this and pause - because the system is meant to work when someone is alone! So if someone else is in the room, they'd be able to help the person if they fall. So I don't think this is a major problem.
+- **False alarms (the base rate problem).** Ye old faithful! It seems no matter how good a system is, there will always be false positives. Falls will be rare compared to regular activities, so we're going to need a system that is well acquanted with regular activities.
 
 They've proven the physical, but the commercialisation is the tricky part. This is starting to make me think if this is a bigger problem than I anticipated - but I do feel like we're getting somewhere. 
+
+# Latest developments
+It was then researching how this tech has developed that I came across Better Stack's video [*I Turned My Wi-Fi Into a Surveillance System*](https://www.youtube.com/watch?v=9Tihk9_jUyo&t=73s) which introduced me to [RuView](https://github.com/ruvnet/ruview). Andress has also built a Wifi kit which I think I'll get and experiment with next weekend. And funnily enough later in the video he highlights this idea I have (which seems lots of others have had too) and RuView already has a fall detection feature built into it.
+
+Andress also mentions an official WiFi standard which includes WiFi LAN sensing. 
+
+All this is telling me there is a moment, and that moment is now to look into this. 
