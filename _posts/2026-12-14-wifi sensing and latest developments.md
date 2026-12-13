@@ -1,5 +1,5 @@
 ---
-title: "Wifi Sensing - a possible route?"
+title: "Wifi Sensing, and latest developments"
 image: /assets/img/IMG_2830.jpg
 published: false
 ---
